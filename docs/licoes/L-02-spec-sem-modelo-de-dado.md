@@ -29,4 +29,4 @@ O portão humano da etapa `contrato` pegou o problema a tempo, e nenhum código 
 - Trocar o item da conferência por "Nenhuma pergunta aberta bloqueia um critério desta entrega".
 - Acrescentar ao `_modelo-spec.md` a linha "Muda o formato do dado? Quais SPECs são afetadas?".
 
-**Virou regra?** sim: `docs/specs/_modelo-spec.md` (seção "Dado e impacto" e conferência) e `.claude/commands/revisar-spec.md` (item 5) (commit a registrar)
+**Virou regra?** sim: `docs/specs/_modelo-spec.md` (seção "Dado e impacto" e conferência) e `.claude/commands/revisar-spec.md` (item 5) (commit d9ec767)

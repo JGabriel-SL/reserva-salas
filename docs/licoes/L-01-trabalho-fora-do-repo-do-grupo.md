@@ -19,4 +19,4 @@ o construtor de começar uma SPEC com dependências pendentes, nem de trabalhar 
 **Sugestão:** dar à etapa `construcao` do fluxo uma condição de entrada: a branch está no repositório do grupo
 (`git remote -v` não aponta para o template) e os critérios de que a SPEC depende já têm teste verde.
 
-**Virou regra?** sim: `docs/fluxo.yaml`, etapa `construcao`, campo `entrada` (commit a registrar)
+**Virou regra?** sim: `docs/fluxo.yaml`, etapa `construcao`, campo `entrada` (commit d9ec767)

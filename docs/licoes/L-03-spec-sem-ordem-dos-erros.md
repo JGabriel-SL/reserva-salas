@@ -27,4 +27,4 @@ combinação de erros. O modelo de SPEC não pede essa ordem.
 - Acrescentar ao `_modelo-spec.md` uma linha "Ordem dos erros", obrigatória quando houver dois ou mais critérios de erro.
 - O `/revisar-spec` deve conferir essa linha.
 
-**Virou regra?** sim: `docs/specs/_modelo-spec.md` (linha "Ordem dos erros" e conferência) e `.claude/commands/revisar-spec.md` (item 5) (commit a registrar)
+**Virou regra?** sim: `docs/specs/_modelo-spec.md` (linha "Ordem dos erros" e conferência) e `.claude/commands/revisar-spec.md` (item 5) (commit d9ec767)
