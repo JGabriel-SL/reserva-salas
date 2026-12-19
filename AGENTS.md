@@ -27,9 +27,14 @@ Especificações em `docs/specs/`. **Nenhum código sem SPEC; nenhum critério s
 4. Implemente o mínimo para passar. Rode `npm test` inteiro.
 5. Mostre o diff e explique as decisões em português.
 
+## Convenções do grupo
+- Mensagem de erro diz o que aconteceu, cita o dado e diz o que fazer (skill `mensagem-de-erro`). O teste confere a mensagem, não só o status.
+- Antes de commitar, mostre o diff e pergunte. Quem autoriza o commit é uma pessoa do grupo.
+
 ## Nunca faça
 - Alterar ou apagar um teste para ele passar. Se o teste parece errado, pare e pergunte.
 - Instalar dependência sem pedir.
 - Gravar segredo, senha ou chave em arquivo. Use variável de ambiente.
 - Mexer em `.github/` ou `.claude/settings.json` sem pedir.
 - Implementar o que está em "Fora de escopo" na SPEC.
+- Começar uma SPEC fora do repositório do grupo ou com critérios de que ela depende ainda pendentes. (L-01)

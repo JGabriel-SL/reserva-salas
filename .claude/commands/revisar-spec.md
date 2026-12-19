@@ -9,4 +9,7 @@ Responda em português, com estas seções:
 2. **Ambiguidades**: perguntas que uma pessoa precisa responder (no máximo 5, as mais importantes primeiro).
 3. **Casos de borda esquecidos**: entradas e situações que nenhum critério cobre.
 4. **Escopo**: o que parece grande demais para uma entrega e o que deveria ir para "Fora de escopo".
-5. **Nota de 0 a 10** para a SPEC, com uma frase de justificativa.
+5. **Dado e ordem dos erros**: a seção "Dado e impacto" decide o formato do dado e lista as SPECs
+   afetadas (L-02)? Com dois ou mais critérios de erro, a ordem dos erros está escrita (L-03)?
+   Pergunta aberta que bloqueia qualquer critério desta entrega, e não só o primeiro, tira nota.
+6. **Nota de 0 a 10** para a SPEC, com uma frase de justificativa.

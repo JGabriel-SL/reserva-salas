@@ -1,6 +1,6 @@
 # SPEC-001 · Reservar sala
 
-- **Situação:** aprovada · CA-1 pronto · CA-3 no Lab 1 · CA-2 no Lab 3
+- **Situação:** implementada · CA-1, CA-2 e CA-3 com teste (`npm test` verde)
 - **Dono:** coordenação do curso
 
 ## Problema
@@ -23,3 +23,5 @@ Cancelamento (SPEC-002), reserva recorrente, aprovação, notificação por e-ma
 ## Riscos e perguntas
 - Fuso horário: todas as datas em ISO 8601 com fuso (ex.: `-03:00`).
 - Reserva que começa agora, neste minuto, é passado? (Decidido: só é passado se `inicio < agora`.)
+- A partir da SPEC-002, toda reserva criada volta com `situacao: "ativa"`. Uma reserva com
+  `situacao: "cancelada"` não conta como conflito no CA-2 (CA-5 da SPEC-002, implementado junto com o CA-2).
