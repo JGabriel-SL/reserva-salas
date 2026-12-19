@@ -1,0 +1,45 @@
+# Fluxo da mini-fábrica do reserva-salas (Lab 4), adaptado do docs/fluxo-exemplo.yaml.
+# Cada etapa tem quem faz, o que entrega e o portão de saída. "# portão humano" marca onde uma pessoa decide.
+fluxo: mini-fabrica
+versao: 1.1.0
+etapas:
+  - id: intencao
+    quem: pessoa
+    entrega: problema descrito e SPEC em rascunho (docs/specs/), com "Dado e impacto" e "Ordem dos erros"   # L-02, L-03
+    portao: o dono confirma as regras de negócio da SPEC          # portão humano (regra de negócio não é decisão do agente)
+
+  - id: contrato
+    quem: agente planejador        # .claude/agents/planejador.md
+    entrada: SPEC aprovada, /revisar-spec sem pergunta aberta que bloqueie um critério desta entrega   # L-02
+    entrega: perguntas, plano por critério e ordem dos passos
+    portao: uma pessoa responde as perguntas e aprova o plano      # portão humano
+
+  - id: construcao
+    quem: agente construtor        # .claude/agents/construtor.md
+    entrada: >-                    # L-01
+      branch no repositório do grupo (git remote -v não aponta para o template) e
+      os critérios de que a SPEC depende já com teste verde
+    entrega: teste que falhou, código, npm test verde
+    portao: npm test verde e hook de segredo sem bloqueio
+
+  - id: revisao
+    quem: agente revisor           # .claude/agents/revisor.md, contexto separado do construtor
+    entrega: APROVADO ou BLOQUEADO com a tabela critério x teste
+    portao: APROVADO; se BLOQUEADO, volta para construcao
+
+  - id: commit
+    quem: pessoa
+    entrega: diff lido e commit na branch, com o pre-commit rodando os testes
+    portao: a pessoa lê o diff e autoriza o commit                 # portão humano (o agente pergunta antes de commitar)
+
+  - id: pr
+    quem: sistema                  # GitHub Actions: ci.yml e revisao-ia.yml
+    entrega: PR com CI verde e comentário da revisão por IA
+    portao: CI verde e uma pessoa do grupo aprova o PR             # portão humano
+
+  - id: licoes
+    quem: pessoa
+    entrega: cada falha do fluxo vira uma lição em docs/licoes/
+    portao: pelo menos uma lição vira mudança neste arquivo, num subagente, no modelo de SPEC ou num comando   # portão humano
+
+# Regra de ouro: quando o agente precisar de uma pessoa, ele para e diz QUEM, O QUÊ e POR QUÊ.
